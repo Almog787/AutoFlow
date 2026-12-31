@@ -1,0 +1,210 @@
+[
+  {
+    "id": "he-automation-5-workflows",
+    "slug": "5-workflows-to-automate",
+    "type": "article",
+    "lang": "he",
+    "title": "5 תהליכים שכל עסק קטן יכול להעביר לאוטומציה כבר השבוע",
+    "excerpt": "מענה מיידי לפניות לקוחות, רישום אוטומטי בגיליון, הפקת דוחות חודשיים ותזכורות יומן – בלי להחליף את התוכנות הקיימות שלכם.",
+    "category": "אוטומציה עסקית",
+    "date": "2026-12-31",
+    "readTime": "4 דק׳ קריאה",
+    "image": "./assets/images/blog_automation_guide_1798726500587.jpg",
+    "imageAlt": "תרשים זרימה של חמישה תהליכים אוטומטיים בעסק קטן",
+    "featured": true,
+    "sections": [
+      {
+        "heading": "למה להתחיל בקטן",
+        "text": "הטעות הנפוצה ביותר היא לנסות להעביר את כל העסק לאוטומציה ביום אחד. במקום זאת, בוחרים תהליך אחד שחוזר על עצמו כל יום וחוסך זמן מדיד כבר מהשבוע הראשון."
+      },
+      {
+        "heading": "1. קליטת פניות לקוחות ומענה ראשוני",
+        "text": "כל פנייה מהאתר נרשמת אוטומטית בגיליון הלקוחות, שולחת הודעת התראה לצוות ומחזירה למתעניין מענה אישי ומסודר תוך שניות."
+      },
+      {
+        "heading": "2. תזכורות מעקב ויומן",
+        "text": "ברגע שנפתחת פנייה או פגישה חדשה, נוצרת משימה ביומן עם תאריך מעקב ברור כדי שאף לקוח לא יישכח בגלל עומס."
+      },
+      {
+        "heading": "3. איסוף נתונים ודוחות חודשיים",
+        "text": "במקום להעתיק מספרים ידנית בין מערכות בכל סוף חודש, זרימה אוטומטית מרכזת את הנתונים לטבלה אחת ומייצרת דוח מסודר."
+      },
+      {
+        "heading": "4. ארגון מסמכים וקבלות",
+        "text": "מסמכים שמגיעים במייל מתויגים ונשמרים אוטומטית בתיקייה המתאימה ב-Google Drive עם שם אחיד וקל לחיפוש."
+      },
+      {
+        "heading": "5. חידוש הצעות מחיר ומעקב סטטוס",
+        "text": "מעקב חכם שולח תזכורת עדינה לאחר מספר ימים ומעדכן את סטטוס הטיפול בלחיצת כפתור אחת."
+      }
+    ]
+  },
+  {
+    "id": "he-recommended-stack-notion-make-sheets",
+    "slug": "recommended-stack-notion-make-sheets",
+    "type": "recommendation",
+    "lang": "he",
+    "title": "המלצת מערכת: שילוב Notion, Make ו-Google Sheets למרכז שליטה אחד",
+    "excerpt": "שילוב כלים חסכוני, גמיש ופשוט לתפעול יומיומי שמתאים לעצמאים, צוותים קטנים ופרויקטים אישיים.",
+    "category": "המלצות כלים",
+    "date": "2026-12-28",
+    "readTime": "3 דק׳ קריאה",
+    "image": "./assets/images/blog_tools_recommendation_1798726502273.jpg",
+    "imageAlt": "סביבת עבודה עם מחשב נייד וטאבלט המציגים מערכת ניהול מסודרת",
+    "featured": false,
+    "sections": [
+      {
+        "heading": "מתי ההמלצה הזו מתאימה",
+        "text": "אם אתם עובדים עם גיליונות אקסל מפוזרים, הודעות ופתקים נפרדים – שילוב של שלושת הכלים האלה מעניק סדר מלא בלי עלויות תוכנה כבדות."
+      },
+      {
+        "heading": "Notion לניהול משימות וידע",
+        "text": "משמש כמרחב עבודה נקי ונוח לפרויקטים, פרוטוקולים, תיעוד לקוחות ותוכניות עבודה במקום אחד."
+      },
+      {
+        "heading": "Google Sheets כבסיס נתונים פשוט ומהיר",
+        "text": "מצוין לקליטת פניות מטפסים, חישובים מהירים, דשבורדים בסיסיים ושיתוף קל עם הנהלת חשבונות או שותפים."
+      },
+      {
+        "heading": "Make כגשר שמחבר הכל",
+        "text": "מריץ את החיבורים ברקע – מעביר נתונים אוטומטית בין האתר, המייל, הגיליון והיומן ללא הקלדות ידניות."
+      }
+    ]
+  },
+  {
+    "id": "he-second-brain-guide",
+    "slug": "second-brain-personal-projects-guide",
+    "type": "article",
+    "lang": "he",
+    "title": "מדריך מעשי: איך בונים Second Brain לניהול פרויקט שיפוץ, לימודים או בית",
+    "excerpt": "שיטה פשוטה לרכז מסמכים, משימות, תקציב ולוחות זמנים בפורטל אחד כך שלא תאבדו שום פרט חשוב.",
+    "category": "ארגון מידע אישי",
+    "date": "2026-12-20",
+    "readTime": "5 דק׳ קריאה",
+    "image": "./assets/images/blog_second_brain_guide_1798726500781.jpg",
+    "imageAlt": "איור תלת-ממדי מינימליסטי של מרכז ידע דיגיטלי Second Brain",
+    "featured": false,
+    "sections": [
+      {
+        "heading": "למה הכל הולך לאיבוד",
+        "text": "כשקבלות נמצאות במייל, משימות בפתק בטלפון ותוכניות בוואטסאפ, כל החלטה דורשת חיפוש מתיש."
+      },
+      {
+        "heading": "שלב 1: תיבת קליטה אחת",
+        "text": "מגדירים מקום יחיד שאליו זורקים כל משימה, קישור או מסמך חדש – וממיינים אותו פעם בשבוע."
+      },
+      {
+        "heading": "שלב 2: הפרדה ברורה ל-4 אזורים",
+        "text": "פרויקטים פעילים, תחומי אחריות שוטפים, חומרי עזר/מסמכים וארכיון. המבנה הזה נשאר מסודר גם אחרי שנה של שימוש."
+      },
+      {
+        "heading": "שלב 3: תצוגת תקציב ולוח זמנים",
+        "text": "טבלה אחת שמציגה מה שולם, מה פתוח ומה תאריך היעד הקרוב חוסכת הפתעות ונותנת שקט נפשי אמיתי."
+      }
+    ]
+  },
+  {
+    "id": "en-automation-5-workflows",
+    "slug": "5-workflows-to-automate-en",
+    "type": "article",
+    "lang": "en",
+    "title": "5 Workflows Every Small Business Can Automate This Week",
+    "excerpt": "Instant client inquiry replies, automatic spreadsheet logging, monthly reporting, and calendar reminders without replacing your existing tools.",
+    "category": "Business Automation",
+    "date": "2026-12-31",
+    "readTime": "4 min read",
+    "image": "./assets/images/blog_automation_guide_1798726500587.jpg",
+    "imageAlt": "Isometric diagram illustrating five automated small business workflows",
+    "featured": true,
+    "sections": [
+      {
+        "heading": "Start with one repetitive bottleneck",
+        "text": "The most common mistake is attempting to automate everything in one day. Pick one high-frequency task first so you save measurable hours right away."
+      },
+      {
+        "heading": "1. Client Inquiry Intake & Instant Reply",
+        "text": "Every website inquiry is logged straight into your tracking sheet, alerts your team, and sends a prompt personal confirmation within seconds."
+      },
+      {
+        "heading": "2. Follow-Up & Calendar Reminders",
+        "text": "New meetings and inquiries automatically generate calendar tasks with clear due dates so no client is overlooked."
+      },
+      {
+        "heading": "3. Monthly Reporting Rollups",
+        "text": "Instead of copying numbers manually across tools at month-end, scheduled workflows compile clean reports automatically."
+      },
+      {
+        "heading": "4. Document & Receipt Filing",
+        "text": "Incoming files from email are sorted and saved into structured Google Drive folders with consistent naming."
+      },
+      {
+        "heading": "5. Proposal Follow-Up Tracking",
+        "text": "Simple status triggers send timely reminders and keep your client pipeline transparent."
+      }
+    ]
+  },
+  {
+    "id": "en-recommended-stack-notion-make-sheets",
+    "slug": "recommended-stack-notion-make-sheets-en",
+    "type": "recommendation",
+    "lang": "en",
+    "title": "Recommended Stack: Combining Notion, Make, and Google Sheets",
+    "excerpt": "A lean, flexible, low-maintenance setup ideal for freelancers, small teams, and structured personal projects.",
+    "category": "Tool Recommendations",
+    "date": "2026-12-28",
+    "readTime": "3 min read",
+    "image": "./assets/images/blog_tools_recommendation_1798726502273.jpg",
+    "imageAlt": "Overhead workspace with laptop and tablet displaying connected workflow boards",
+    "featured": false,
+    "sections": [
+      {
+        "heading": "When this combination works best",
+        "text": "If your information is split across scattered spreadsheets, messages, and notes, these three tools create a unified hub without expensive enterprise software."
+      },
+      {
+        "heading": "Notion for projects & knowledge",
+        "text": "Clean workspace for documentation, meeting notes, client context, and active project boards."
+      },
+      {
+        "heading": "Google Sheets for structured data",
+        "text": "Fast, transparent storage for form submissions, simple dashboards, and easy sharing with accountants or partners."
+      },
+      {
+        "heading": "Make as the automation glue",
+        "text": "Moves data reliably between your website, inbox, sheet, and calendar with zero manual copy-paste."
+      }
+    ]
+  },
+  {
+    "id": "en-second-brain-guide",
+    "slug": "second-brain-personal-projects-guide-en",
+    "type": "article",
+    "lang": "en",
+    "title": "Practical Guide: Building a Second Brain for Personal Projects",
+    "excerpt": "A simple framework to organize documents, tasks, budgets, and timelines in one central portal with zero lost details.",
+    "category": "Personal Systems",
+    "date": "2026-12-20",
+    "readTime": "5 min read",
+    "image": "./assets/images/blog_second_brain_guide_1798726500781.jpg",
+    "imageAlt": "Minimalist 3D isometric illustration of a digital Second Brain knowledge hub",
+    "featured": false,
+    "sections": [
+      {
+        "heading": "Why information gets lost",
+        "text": "When receipts live in email, tasks sit in phone notes, and plans float inside chat threads, every decision takes unnecessary effort."
+      },
+      {
+        "heading": "Step 1: One unified inbox",
+        "text": "Capture every new link, file, or task into one single destination and sort it once a week."
+      },
+      {
+        "heading": "Step 2: Four clear areas",
+        "text": "Active projects, ongoing responsibilities, reference documents, and archive. This structure stays clean even a year later."
+      },
+      {
+        "heading": "Step 3: Budget & timeline visibility",
+        "text": "A single view showing what is paid, what is pending, and upcoming deadlines brings genuine peace of mind."
+      }
+    ]
+  }
+]

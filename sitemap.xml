@@ -48,4 +48,42 @@
       <image:title>GlobalCalcPro - Web Development &amp; Smart Automation</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://globalcalcpro.com/blog.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://globalcalcpro.com/blog.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://globalcalcpro.com/blog-en.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://globalcalcpro.com/blog.html" />
+    <image:image>
+      <image:loc>https://globalcalcpro.com/assets/images/og_blog_globalcalcpro_1798726500669.jpg</image:loc>
+      <image:title>בלוג GlobalCalcPro - מאמרים והמלצות כלים</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://globalcalcpro.com/assets/images/blog_automation_guide_1798726500587.jpg</image:loc>
+      <image:title>5 תהליכים שכל עסק קטן יכול להעביר לאוטומציה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://globalcalcpro.com/assets/images/blog_tools_recommendation_1798726502273.jpg</image:loc>
+      <image:title>המלצת מערכת: Notion, Make ו-Google Sheets</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://globalcalcpro.com/assets/images/blog_second_brain_guide_1798726500781.jpg</image:loc>
+      <image:title>מדריך בניית Second Brain לפרויקטים אישיים</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://globalcalcpro.com/blog-en.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://globalcalcpro.com/blog-en.html" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://globalcalcpro.com/blog.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://globalcalcpro.com/blog.html" />
+    <image:image>
+      <image:loc>https://globalcalcpro.com/assets/images/og_blog_globalcalcpro_1798726500669.jpg</image:loc>
+      <image:title>GlobalCalcPro Blog - Guides &amp; Tool Recommendations</image:title>
+    </image:image>
+  </url>
 </urlset>

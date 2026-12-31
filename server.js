@@ -80,6 +80,8 @@ const publicFiles = new Map([
   ['/', 'index.html'],
   ['/index.html', 'index.html'],
   ['/en.html', 'en.html'],
+  ['/blog.html', 'blog.html'],
+  ['/blog-en.html', 'blog-en.html'],
   ['/sitemap.xml', 'sitemap.xml'],
   ['/robots.txt', 'robots.txt'],
   ['/llms.txt', 'llms.txt'],

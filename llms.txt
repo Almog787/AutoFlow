@@ -3,8 +3,15 @@
 > Digital agency specializing in custom web development, business process automation, AI workflow integration, and personal knowledge management (Second Brain) systems. Based in Israel, serving clients in Hebrew and English.
 
 ## Official Pages
-- [Hebrew Homepage](https://globalcalcpro.com/): Main site in Hebrew (RTL) covering services, workflow process, approach, case studies, FAQ, and free consultation contact form.
-- [English Homepage](https://globalcalcpro.com/en.html): Full English (LTR) version of GlobalCalcPro services, workflow process, approach, case studies, FAQ, and free consultation contact form.
+- [Hebrew Homepage](https://globalcalcpro.com/): Main site in Hebrew (RTL) covering services, interactive automation vs manual preview, workflow process, approach, case studies, FAQ, and free consultation contact form.
+- [English Homepage](https://globalcalcpro.com/en.html): Full English (LTR) version of GlobalCalcPro services, interactive automation preview, process, approach, case studies, FAQ, and free consultation contact form.
+- [Blog & Recommendations (Hebrew)](https://globalcalcpro.com/blog.html): Practical Hebrew articles, automation guides, and tool recommendations.
+- [Blog & Recommendations (English)](https://globalcalcpro.com/blog-en.html): Practical English articles, automation guides, and tool recommendations.
+
+## Featured Articles & Recommendations
+- 5 Workflows Every Small Business Can Automate This Week (https://globalcalcpro.com/blog.html#5-workflows-to-automate | https://globalcalcpro.com/blog-en.html#5-workflows-to-automate-en)
+- Recommended Stack: Combining Notion, Make, and Google Sheets (https://globalcalcpro.com/blog.html#recommended-stack-notion-make-sheets | https://globalcalcpro.com/blog-en.html#recommended-stack-notion-make-sheets-en)
+- Practical Guide: Building a Second Brain for Personal Projects (https://globalcalcpro.com/blog.html#second-brain-personal-projects-guide | https://globalcalcpro.com/blog-en.html#second-brain-personal-projects-guide-en)
 
 ## Core Services
 - **Personal Knowledge Management (Second Brain)**: Smart workspaces built in Notion and Airtable for households, studies, renovation/construction projects, and personal organization.
@@ -15,17 +22,6 @@
 
 ## Technologies Used
 - Make, Zapier, Notion, Airtable, ChatGPT (AI), Google Workspace, Shopify.
-
-## How It Works
-1. Characterization & Mapping — identify repetitive tasks and bottlenecks.
-2. Building & Implementation — construct connected automated workflows.
-3. Testing & Optimization — verify reliability and usability.
-4. Training & Peace of Mind — hand over simple daily workflows.
-
-## Frequently Asked Questions
-- **Suitable for individuals?** Yes, including home renovation, studies, tasks, documents, and budget organization.
-- **Suitable for small businesses?** Yes, typically helping lean teams save 5–10 hours of administrative work per week.
-- **Must existing software be replaced?** No, GlobalCalcPro connects existing tools (WhatsApp, Google Workspace, accounting software, calendars).
 
 ## Contact & Resources
 - Consultation form (Hebrew): https://globalcalcpro.com/#contact
