@@ -102,6 +102,53 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // ==========================================
+    // 0.5 הדגמה אינטראקטיבית בהירו (אוטומציה מול ידני)
+    // ==========================================
+    const showcase = document.getElementById('hero-showcase');
+    if (showcase) {
+        const tabs = showcase.querySelectorAll('[data-showcase-mode]');
+        const panels = showcase.querySelectorAll('[data-panel]');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const mode = tab.getAttribute('data-showcase-mode');
+                if (!mode || showcase.dataset.mode === mode) return;
+                showcase.dataset.mode = mode;
+
+                tabs.forEach(t => {
+                    const active = t === tab;
+                    t.classList.toggle('active', active);
+                    t.setAttribute('aria-selected', String(active));
+                });
+
+                panels.forEach(p => {
+                    const active = p.getAttribute('data-panel') === mode;
+                    p.classList.toggle('active', active);
+                    p.hidden = !active;
+                });
+
+                trackEvent('hero_demo_toggle', {
+                    event_category: 'Hero',
+                    demo_mode: mode
+                });
+            });
+        });
+
+        showcase.querySelectorAll('.showcase-link').forEach(link => {
+            link.addEventListener('click', () => {
+                const mode = showcase.dataset.mode || 'automated';
+                trackEvent('hero_demo_cta', {
+                    event_category: 'Hero',
+                    demo_mode: mode
+                });
+                const nameField = document.getElementById('lead-name');
+                if (nameField) {
+                    window.setTimeout(() => nameField.focus({ preventScroll: true }), 450);
+                }
+            });
+        });
+    }
+
+    // ==========================================
     // 1. אנימציות חשיפה בגלילה (Scroll Reveal)
     // ==========================================
     const revealElements = document.querySelectorAll('.reveal');

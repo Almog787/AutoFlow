@@ -25,8 +25,7 @@
     <meta name="twitter:description" content="בואו נבנה עסק אינטרנטי אוטומטי שמייצר תוצאות. השאירו פרטים עכשיו וקבלו הצעת מחיר בחינם!">
     <meta name="twitter:image" content="https://globalcalcpro.com/assets/images/og_banner_globalcalcpro_1798724482245.jpg">
     
-    <!-- Preload Hero Image -->
-    <link rel="preload" as="image" href="./assets/images/hero_workspace_1794069808178.jpg">
+    <!-- Preload OG / Brand Assets -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVBPDCDWWG"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -163,8 +162,109 @@
                         <a href="#process" class="btn btn-outline" onclick="gtag('event', 'click_hero', {'action': 'process'});">איך זה עובד</a>
                     </div>
                 </div>
-                <div class="hero-image-wrapper reveal">
-                    <img src="./assets/images/hero_workspace_1794069808178.jpg" alt="סביבת עבודה פרודוקטיבית ומסודרת" width="800" height="600" class="hero-img" referrerPolicy="no-referrer">
+                <div class="hero-showcase-wrapper" aria-label="הדגמה אינטראקטיבית של אוטומציה">
+                    <div class="hero-showcase" id="hero-showcase" data-mode="automated">
+                        <div class="showcase-tabs" role="tablist" aria-label="השוואה בין תהליך אוטומטי לידני">
+                            <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-showcase-mode="automated" id="tab-automated">
+                                עם אוטומציה
+                            </button>
+                            <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-showcase-mode="manual" id="tab-manual">
+                                בלי אוטומציה
+                            </button>
+                        </div>
+
+                        <div class="showcase-body">
+                            <div class="showcase-panel active" data-panel="automated" role="tabpanel" aria-labelledby="tab-automated">
+                                <div class="flow-list">
+                                    <div class="flow-step">
+                                        <span class="flow-index">01</span>
+                                        <div class="flow-content">
+                                            <strong>פנייה חדשה מהאתר</strong>
+                                            <span>נקלטת אוטומטית בגיליון הלקוחות</span>
+                                        </div>
+                                        <span class="flow-icon flow-icon-done" aria-hidden="true">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                        </span>
+                                    </div>
+                                    <div class="flow-step">
+                                        <span class="flow-index">02</span>
+                                        <div class="flow-content">
+                                            <strong>מענה אישי ב-WhatsApp</strong>
+                                            <span>נשלח תוך שניות · אפס המתנה</span>
+                                        </div>
+                                        <span class="flow-icon flow-icon-done" aria-hidden="true">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                        </span>
+                                    </div>
+                                    <div class="flow-step">
+                                        <span class="flow-index">03</span>
+                                        <div class="flow-content">
+                                            <strong>משימה ותזכורת ביומן</strong>
+                                            <span>ארגון מלא · 0 הקלדות ידניות</span>
+                                        </div>
+                                        <span class="flow-icon flow-icon-done" aria-hidden="true">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="showcase-summary">
+                                    <div class="summary-metrics">
+                                        <span><strong>40 שעות</strong> חיסכון חודשי</span>
+                                        <span class="summary-sep" aria-hidden="true">·</span>
+                                        <span><strong>עד דקה</strong> זמן מענה</span>
+                                    </div>
+                                    <a href="#contact" class="showcase-link" id="hero-showcase-cta">
+                                        רוצים מערכת כזו אצלכם? השאירו פרטים ←
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="showcase-panel" data-panel="manual" role="tabpanel" aria-labelledby="tab-manual" hidden>
+                                <div class="flow-list">
+                                    <div class="flow-step flow-step-manual">
+                                        <span class="flow-index">01</span>
+                                        <div class="flow-content">
+                                            <strong>הודעות מפוזרות בכל מקום</strong>
+                                            <span>מייל, WhatsApp, פתקים בטלפון</span>
+                                        </div>
+                                        <span class="flow-icon flow-icon-warn" aria-hidden="true">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line><circle cx="12" cy="12" r="9"></circle></svg>
+                                        </span>
+                                    </div>
+                                    <div class="flow-step flow-step-manual">
+                                        <span class="flow-index">02</span>
+                                        <div class="flow-content">
+                                            <strong>העתק-הדבק לטבלאות ומסמכים</strong>
+                                            <span>עבודה ידנית שחוזרת כל יום</span>
+                                        </div>
+                                        <span class="flow-icon flow-icon-warn" aria-hidden="true">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line><circle cx="12" cy="12" r="9"></circle></svg>
+                                        </span>
+                                    </div>
+                                    <div class="flow-step flow-step-manual">
+                                        <span class="flow-index">03</span>
+                                        <div class="flow-content">
+                                            <strong>פניות שמתעכבות ונשכחות</strong>
+                                            <span>מעקב לא מסודר בגלל עומס</span>
+                                        </div>
+                                        <span class="flow-icon flow-icon-warn" aria-hidden="true">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line><circle cx="12" cy="12" r="9"></circle></svg>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="showcase-summary">
+                                    <div class="summary-metrics summary-metrics-manual">
+                                        <span><strong>שעות עבודה</strong> מתבזבזות</span>
+                                        <span class="summary-sep" aria-hidden="true">·</span>
+                                        <span><strong>מתעניינים</strong> מחכים למענה</span>
+                                    </div>
+                                    <a href="#contact" class="showcase-link" data-showcase-cta="manual">
+                                        בואו נעביר את זה לאוטומטי ←
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
