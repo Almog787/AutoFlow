@@ -12,7 +12,10 @@ document.addEventListener('DOMContentLoaded', async () => {
               copyLink: 'העתקת קישור',
               copied: 'הקישור הועתק ✓',
               shareWa: 'שיתוף ב-WhatsApp',
-              talkToUs: 'לייעוץ חינם'
+              talkToUs: 'לייעוץ חינם',
+              updated: 'נבדק',
+              reviewedByLabel: 'נבדק ע״י',
+              sourcesTitle: 'מקורות ותיעוד רשמי שנבדקו'
           }
         : {
               article: 'Article',
@@ -23,7 +26,10 @@ document.addEventListener('DOMContentLoaded', async () => {
               copyLink: 'Copy link',
               copied: 'Link copied ✓',
               shareWa: 'Share on WhatsApp',
-              talkToUs: 'Free Consultation'
+              talkToUs: 'Free Consultation',
+              updated: 'Reviewed',
+              reviewedByLabel: 'Reviewed by',
+              sourcesTitle: 'Verified Official Sources'
           };
 
     function trackEvent(eventName, params = {}) {
@@ -79,7 +85,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         meta.className = 'post-meta';
 
         const typeLabel = post.type === 'recommendation' ? copy.recommendation : copy.article;
-        const parts = [typeLabel, post.category, post.readTime, post.date];
+        const modifiedLabel = post.dateModified ? `${copy.updated}: ${post.dateModified}` : post.date;
+        const parts = [typeLabel, post.category, post.readTime, modifiedLabel];
         parts.forEach((value, idx) => {
             if (!value) return;
             if (idx > 0) {
@@ -96,6 +103,15 @@ document.addEventListener('DOMContentLoaded', async () => {
         return meta;
     }
 
+    function isSafeHttpUrl(rawUrl) {
+        try {
+            const parsed = new URL(rawUrl);
+            return parsed.protocol === 'https:' || parsed.protocol === 'http:';
+        } catch {
+            return false;
+        }
+    }
+
     function openPost(post, pushHash = true) {
         if (!overlay || !post) return;
         activePost = post;
@@ -110,6 +126,14 @@ document.addEventListener('DOMContentLoaded', async () => {
         if (readerMeta) {
             readerMeta.textContent = '';
             readerMeta.appendChild(createMetaRow(post));
+            if (post.reviewedBy) {
+                const ver = document.createElement('p');
+                ver.className = 'reader-verification';
+                const publishedPart = post.datePublished || post.date || '';
+                const modifiedPart = post.dateModified || publishedPart;
+                ver.textContent = `${copy.reviewedByLabel}: ${post.reviewedBy} · ${copy.updated}: ${modifiedPart}`;
+                readerMeta.appendChild(ver);
+            }
         }
         if (readerTitle) readerTitle.textContent = post.title;
         if (readerExcerpt) readerExcerpt.textContent = post.excerpt;
@@ -126,6 +150,35 @@ document.addEventListener('DOMContentLoaded', async () => {
                 wrap.appendChild(p);
                 readerContent.appendChild(wrap);
             });
+
+            const validSources = (post.sources || []).filter(s => s && s.title && isSafeHttpUrl(s.url));
+            if (validSources.length > 0) {
+                const srcBox = document.createElement('div');
+                srcBox.className = 'reader-sources';
+                const srcTitle = document.createElement('h4');
+                srcTitle.textContent = copy.sourcesTitle;
+                const ul = document.createElement('ul');
+                validSources.forEach(src => {
+                    const li = document.createElement('li');
+                    const a = document.createElement('a');
+                    a.href = src.url;
+                    a.target = '_blank';
+                    a.rel = 'noopener noreferrer';
+                    a.textContent = `${src.title} ↗`;
+                    a.addEventListener('click', () => {
+                        trackEvent('blog_source_click', {
+                            event_category: 'Blog',
+                            post_slug: post.slug,
+                            source_url: src.url
+                        });
+                    });
+                    li.appendChild(a);
+                    ul.appendChild(li);
+                });
+                srcBox.appendChild(srcTitle);
+                srcBox.appendChild(ul);
+                readerContent.appendChild(srcBox);
+            }
         }
 
         const postUrl = `${window.location.origin}${window.location.pathname}#${encodeURIComponent(post.slug)}`;

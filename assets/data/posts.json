@@ -8,10 +8,31 @@
     "excerpt": "מענה מיידי לפניות לקוחות, רישום אוטומטי בגיליון, הפקת דוחות חודשיים ותזכורות יומן – בלי להחליף את התוכנות הקיימות שלכם.",
     "category": "אוטומציה עסקית",
     "date": "2026-12-31",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31",
+    "reviewedBy": "צוות העריכה של GlobalCalcPro",
     "readTime": "4 דק׳ קריאה",
     "image": "./assets/images/blog_automation_guide_1798726500587.jpg",
     "imageAlt": "תרשים זרימה של חמישה תהליכים אוטומטיים בעסק קטן",
     "featured": true,
+    "sources": [
+      {
+        "title": "Google Apps Script Official Documentation",
+        "url": "https://developers.google.com/apps-script"
+      },
+      {
+        "title": "Google Sheets Help Center",
+        "url": "https://support.google.com/docs/"
+      },
+      {
+        "title": "Google Calendar Help Center",
+        "url": "https://support.google.com/calendar/"
+      },
+      {
+        "title": "Google Drive Developer Docs",
+        "url": "https://developers.google.com/drive"
+      }
+    ],
     "sections": [
       {
         "heading": "למה להתחיל בקטן",
@@ -48,10 +69,27 @@
     "excerpt": "שילוב כלים חסכוני, גמיש ופשוט לתפעול יומיומי שמתאים לעצמאים, צוותים קטנים ופרויקטים אישיים.",
     "category": "המלצות כלים",
     "date": "2026-12-28",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-31",
+    "reviewedBy": "צוות העריכה של GlobalCalcPro",
     "readTime": "3 דק׳ קריאה",
     "image": "./assets/images/blog_tools_recommendation_1798726502273.jpg",
     "imageAlt": "סביבת עבודה עם מחשב נייד וטאבלט המציגים מערכת ניהול מסודרת",
     "featured": false,
+    "sources": [
+      {
+        "title": "Make Official Help Center",
+        "url": "https://help.make.com/"
+      },
+      {
+        "title": "Notion Official Help Center",
+        "url": "https://www.notion.com/help"
+      },
+      {
+        "title": "Google Workspace Official Site",
+        "url": "https://workspace.google.com/"
+      }
+    ],
     "sections": [
       {
         "heading": "מתי ההמלצה הזו מתאימה",
@@ -80,10 +118,27 @@
     "excerpt": "שיטה פשוטה לרכז מסמכים, משימות, תקציב ולוחות זמנים בפורטל אחד כך שלא תאבדו שום פרט חשוב.",
     "category": "ארגון מידע אישי",
     "date": "2026-12-20",
+    "datePublished": "2026-12-20",
+    "dateModified": "2026-12-31",
+    "reviewedBy": "צוות העריכה של GlobalCalcPro",
     "readTime": "5 דק׳ קריאה",
     "image": "./assets/images/blog_second_brain_guide_1798726500781.jpg",
     "imageAlt": "איור תלת-ממדי מינימליסטי של מרכז ידע דיגיטלי Second Brain",
     "featured": false,
+    "sources": [
+      {
+        "title": "Notion Official Help Center",
+        "url": "https://www.notion.com/help"
+      },
+      {
+        "title": "Google Sheets Help Center",
+        "url": "https://support.google.com/docs/"
+      },
+      {
+        "title": "Google Drive Developer Docs",
+        "url": "https://developers.google.com/drive"
+      }
+    ],
     "sections": [
       {
         "heading": "למה הכל הולך לאיבוד",
@@ -112,10 +167,31 @@
     "excerpt": "Instant client inquiry replies, automatic spreadsheet logging, monthly reporting, and calendar reminders without replacing your existing tools.",
     "category": "Business Automation",
     "date": "2026-12-31",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31",
+    "reviewedBy": "GlobalCalcPro Editorial Team",
     "readTime": "4 min read",
     "image": "./assets/images/blog_automation_guide_1798726500587.jpg",
     "imageAlt": "Isometric diagram illustrating five automated small business workflows",
     "featured": true,
+    "sources": [
+      {
+        "title": "Google Apps Script Official Documentation",
+        "url": "https://developers.google.com/apps-script"
+      },
+      {
+        "title": "Google Sheets Help Center",
+        "url": "https://support.google.com/docs/"
+      },
+      {
+        "title": "Google Calendar Help Center",
+        "url": "https://support.google.com/calendar/"
+      },
+      {
+        "title": "Google Drive Developer Docs",
+        "url": "https://developers.google.com/drive"
+      }
+    ],
     "sections": [
       {
         "heading": "Start with one repetitive bottleneck",
@@ -152,10 +228,27 @@
     "excerpt": "A lean, flexible, low-maintenance setup ideal for freelancers, small teams, and structured personal projects.",
     "category": "Tool Recommendations",
     "date": "2026-12-28",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-31",
+    "reviewedBy": "GlobalCalcPro Editorial Team",
     "readTime": "3 min read",
     "image": "./assets/images/blog_tools_recommendation_1798726502273.jpg",
     "imageAlt": "Overhead workspace with laptop and tablet displaying connected workflow boards",
     "featured": false,
+    "sources": [
+      {
+        "title": "Make Official Help Center",
+        "url": "https://help.make.com/"
+      },
+      {
+        "title": "Notion Official Help Center",
+        "url": "https://www.notion.com/help"
+      },
+      {
+        "title": "Google Workspace Official Site",
+        "url": "https://workspace.google.com/"
+      }
+    ],
     "sections": [
       {
         "heading": "When this combination works best",
@@ -184,10 +277,27 @@
     "excerpt": "A simple framework to organize documents, tasks, budgets, and timelines in one central portal with zero lost details.",
     "category": "Personal Systems",
     "date": "2026-12-20",
+    "datePublished": "2026-12-20",
+    "dateModified": "2026-12-31",
+    "reviewedBy": "GlobalCalcPro Editorial Team",
     "readTime": "5 min read",
     "image": "./assets/images/blog_second_brain_guide_1798726500781.jpg",
     "imageAlt": "Minimalist 3D isometric illustration of a digital Second Brain knowledge hub",
     "featured": false,
+    "sources": [
+      {
+        "title": "Notion Official Help Center",
+        "url": "https://www.notion.com/help"
+      },
+      {
+        "title": "Google Sheets Help Center",
+        "url": "https://support.google.com/docs/"
+      },
+      {
+        "title": "Google Drive Developer Docs",
+        "url": "https://developers.google.com/drive"
+      }
+    ],
     "sections": [
       {
         "heading": "Why information gets lost",

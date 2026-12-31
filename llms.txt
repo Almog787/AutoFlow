@@ -13,6 +13,11 @@
 - Recommended Stack: Combining Notion, Make, and Google Sheets (https://globalcalcpro.com/blog.html#recommended-stack-notion-make-sheets | https://globalcalcpro.com/blog-en.html#recommended-stack-notion-make-sheets-en)
 - Practical Guide: Building a Second Brain for Personal Projects (https://globalcalcpro.com/blog.html#second-brain-personal-projects-guide | https://globalcalcpro.com/blog-en.html#second-brain-personal-projects-guide-en)
 
+## Editorial & Verification Standards
+- Editorial & Verification Policy (Hebrew): https://globalcalcpro.com/blog.html#editorial-policy
+- Editorial & Verification Policy (English): https://globalcalcpro.com/blog-en.html#editorial-policy
+- Guides and tool recommendations are reviewed by the GlobalCalcPro Editorial Team with publication/review dates and direct citations to official documentation (Google Workspace, Apps Script, Google Drive, Google Calendar, Notion, Make).
+
 ## Core Services
 - **Personal Knowledge Management (Second Brain)**: Smart workspaces built in Notion and Airtable for households, studies, renovation/construction projects, and personal organization.
 - **Custom Web Development**: Fast, responsive corporate websites, landing pages, and e-commerce stores tailored to brand identity and conversion.
