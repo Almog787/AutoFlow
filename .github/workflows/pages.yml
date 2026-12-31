@@ -1,8 +1,10 @@
-name: Deploy static content to Pages
+name: Deploy GlobalCalcPro to GitHub Pages
 
 on:
   push:
-    branches: ["main", "master"]
+    branches:
+      - main
+      - master
   workflow_dispatch:
 
 permissions:
@@ -15,25 +17,46 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Stage public site files
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp index.html en.html 404.html sitemap.xml robots.txt llms.txt CNAME _site/
+          cp -r assets _site/
+          touch _site/.nojekyll
+
+      - name: Verify staged site files
+        run: |
+          for file in index.html en.html 404.html sitemap.xml robots.txt llms.txt CNAME; do
+            test -s "_site/${file}" || { echo "Missing or empty: ${file}"; exit 1; }
+          done
+          test -d "_site/assets/images" || { echo "Missing assets/images"; exit 1; }
+          python3 -c "import xml.etree.ElementTree as ET; ET.parse('_site/sitemap.xml')"
+          echo "All staged public files verified."
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    needs: build
+    timeout-minutes: 10
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-      - name: Stage public site files
-        run: |
-          mkdir -p _site
-          cp index.html en.html 404.html sitemap.xml robots.txt llms.txt CNAME _site/
-          cp -r assets _site/
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: '_site'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
