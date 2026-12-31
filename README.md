@@ -1,4 +1,4 @@
-# 🚀 AutoFlow | Smart Web Development & Business Automation
+# 🚀 GlobalCalcPro | Smart Web Development & Business Automation
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Active-brightgreen" alt="Status">
@@ -14,7 +14,7 @@
 ## 🇮🇱 עברית (Hebrew)
 
 ### הפכו את האתר שלכם למכונה שמייצרת לקוחות
-**AutoFlow** היא סוכנות דיגיטל ואוטומציה עסקית המתמחה בבניית אתרים חכמים ואוטומציה של תהליכי עבודה. אנחנו בונים מערכות תפעוליות שמייצרות לידים, חוסכות שעות עבודה ידניות ומסדרות את הנתונים ישירות במערכות הניהול שלכם.
+**GlobalCalcPro** היא סוכנות דיגיטל ואוטומציה עסקית המתמחה בבניית אתרים חכמים ואוטומציה של תהליכי עבודה. אנחנו בונים מערכות תפעוליות שמייצרות לידים, חוסכות שעות עבודה ידניות ומסדרות את הנתונים ישירות במערכות הניהול שלכם.
 
 #### 🛠 מה אנחנו עושים?
 * **פיתוח אתרים בהתאמה אישית:** אתרי תדמית, דפי נחיתה וחנויות איקומרס מהירות וממירות.
@@ -32,7 +32,7 @@
 ## 🇺🇸 English Version
 
 ### Turn your website into a client-generating machine
-**AutoFlow** is a digital boutique agency specializing in building smart websites and business workflow automations. We design operational systems that save time, eliminate repetitive manual data entry, and streamline your operations.
+**GlobalCalcPro** is a digital boutique agency specializing in building smart websites and business workflow automations. We design operational systems that save time, eliminate repetitive manual data entry, and streamline your operations.
 
 #### 🛠 Core Capabilities
 * **Custom Web Development:** High-converting landing pages and fast corporate websites.
@@ -64,6 +64,6 @@ npm run dev
 ---
 
 <p align="center">
-  Built with ❤️ by <b>AutoFlow</b> <br>
-  © 2026 AutoFlow Digital Solutions. All rights reserved.
+  Built with ❤️ by <b>GlobalCalcPro</b> <br>
+  © 2026 GlobalCalcPro Digital Solutions. All rights reserved.
 </p>

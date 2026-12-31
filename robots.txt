@@ -1,4 +1,70 @@
+# GlobalCalcPro - Search Engine & AI Crawler Policy
+# Official Domain: https://globalcalcpro.com/
+
+# General crawlers
 User-agent: *
 Allow: /
 
+# Google Search & Google AI (Gemini / AI Overviews)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# OpenAI / ChatGPT Search
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Microsoft Bing & Copilot
+User-agent: Bingbot
+Allow: /
+
+# Apple Intelligence & Siri
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Meta AI
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# DuckDuckGo AI
+User-agent: DuckAssistBot
+Allow: /
+
+# Common Crawl
+User-agent: CCBot
+Allow: /
+
+# XML Sitemap & LLM Context
 Sitemap: https://globalcalcpro.com/sitemap.xml
+# LLMs info: https://globalcalcpro.com/llms.txt

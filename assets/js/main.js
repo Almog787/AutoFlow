@@ -7,6 +7,101 @@ export const GOOGLE_SHEETS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfy
 
 document.addEventListener('DOMContentLoaded', function() {
     // ==========================================
+    // 0. עזר לדיווח אירועי Google Analytics 4 מתקדם (ללא מידע אישי)
+    // ==========================================
+    const pageLang = document.documentElement.lang === 'en' ? 'en' : 'he';
+    function trackEvent(eventName, params = {}) {
+        if (typeof window.gtag === 'function') {
+            window.gtag('event', eventName, {
+                page_language: pageLang,
+                ...params
+            });
+        }
+    }
+
+    // מעקב עומק גלילה (25%, 50%, 75%, 90%)
+    const scrollMilestones = [25, 50, 75, 90];
+    const reachedMilestones = new Set();
+    let scrollTicking = false;
+    window.addEventListener('scroll', () => {
+        if (scrollTicking) return;
+        scrollTicking = true;
+        window.requestAnimationFrame(() => {
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            if (docHeight > 0) {
+                const percent = Math.round((window.scrollY / docHeight) * 100);
+                scrollMilestones.forEach(m => {
+                    if (percent >= m && !reachedMilestones.has(m)) {
+                        reachedMilestones.add(m);
+                        trackEvent('scroll_depth', {
+                            event_category: 'Engagement',
+                            percent_scrolled: m
+                        });
+                    }
+                });
+            }
+            scrollTicking = false;
+        });
+    }, { passive: true });
+
+    // מעקב צפייה בסקשנים מרכזיים באתר
+    const seenSections = new Set();
+    const sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting && entry.target.id && !seenSections.has(entry.target.id)) {
+                seenSections.add(entry.target.id);
+                trackEvent('view_section', {
+                    event_category: 'Engagement',
+                    section_id: entry.target.id
+                });
+            }
+        });
+    }, { threshold: 0.35 });
+    document.querySelectorAll('main section[id]').forEach(sec => sectionObserver.observe(sec));
+
+    // מעקב קריאה מעמיקה (30 שניות אקטיביות בעמוד)
+    let engagedTimer = null;
+    function startEngagedTimer() {
+        if (engagedTimer) return;
+        engagedTimer = window.setTimeout(() => {
+            if (document.visibilityState === 'visible') {
+                trackEvent('engaged_read', {
+                    event_category: 'Engagement',
+                    seconds_on_page: 30
+                });
+            }
+        }, 30000);
+    }
+    if (document.visibilityState === 'visible') {
+        startEngagedTimer();
+    } else {
+        document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'visible') startEngagedTimer();
+        }, { once: true });
+    }
+
+    // מעקב לחיצות על קישורים חיצוניים
+    document.addEventListener('click', (e) => {
+        const link = e.target.closest('a[href]');
+        if (!link) return;
+        const href = link.getAttribute('href') || '';
+        if (/^https?:\/\//i.test(href)) {
+            try {
+                const targetUrl = new URL(href);
+                if (targetUrl.hostname !== window.location.hostname) {
+                    trackEvent('outbound_click', {
+                        event_category: 'Navigation',
+                        link_domain: targetUrl.hostname,
+                        link_url: href
+                    });
+                }
+            } catch {
+                // ignore malformed URLs
+            }
+        }
+    });
+
+    // ==========================================
     // 1. אנימציות חשיפה בגלילה (Scroll Reveal)
     // ==========================================
     const revealElements = document.querySelectorAll('.reveal');
@@ -29,7 +124,7 @@ document.addEventListener('DOMContentLoaded', function() {
         } else {
             header.classList.remove('scrolled');
         }
-    });
+    }, { passive: true });
 
     // ==========================================
     // 3. תפריט מובייל (Mobile Menu)
@@ -38,7 +133,11 @@ document.addEventListener('DOMContentLoaded', function() {
     const navLinks = document.getElementById('nav-links');
     if (menuToggle && navLinks) {
         menuToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
+            const isOpen = navLinks.classList.toggle('active');
+            trackEvent('mobile_menu_toggle', {
+                event_category: 'Navigation',
+                state: isOpen ? 'open' : 'close'
+            });
         });
     }
     document.querySelectorAll('.nav-links a').forEach(link => {
@@ -48,16 +147,24 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // ==========================================
-    // 4. שאלות ותשובות (FAQ Toggle)
+    // 4. שאלות ותשובות (FAQ Toggle + Analytics)
     // ==========================================
-    document.querySelectorAll('.faq-item').forEach(item => {
+    document.querySelectorAll('.faq-item').forEach((item, index) => {
         item.addEventListener('click', () => {
-            item.classList.toggle('active');
+            const isOpen = item.classList.toggle('active');
+            const questionEl = item.querySelector('.faq-question');
+            const questionText = questionEl ? questionEl.textContent.trim().slice(0, 80) : `faq_${index + 1}`;
+            trackEvent('faq_toggle', {
+                event_category: 'FAQ',
+                question_index: index + 1,
+                question_text: questionText,
+                state: isOpen ? 'open' : 'close'
+            });
         });
     });
 
     // ==========================================
-    // 5. חיבור טופס לידים לגוגל שייטס (Google Sheets CRM)
+    // 5. חיבור טופס פניות לגוגל שייטס (Google Sheets CRM)
     // ==========================================
     const leadForm = document.getElementById('lead-form');
     const leadSuccess = document.getElementById('lead-success');
@@ -73,6 +180,20 @@ document.addEventListener('DOMContentLoaded', function() {
 
     const nameError = document.getElementById('name-error');
     const phoneError = document.getElementById('phone-error');
+
+    let formStarted = false;
+    [nameInput, phoneInput, messageInput].forEach(input => {
+        if (!input) return;
+        input.addEventListener('focus', () => {
+            if (!formStarted) {
+                formStarted = true;
+                trackEvent('form_start', {
+                    event_category: 'Contact',
+                    form_id: 'lead-form'
+                });
+            }
+        });
+    });
 
     function showAlert(text, isWarning = false) {
         if (!contactAlert || !contactAlertText) return;
@@ -120,29 +241,41 @@ document.addEventListener('DOMContentLoaded', function() {
                 return;
             }
 
-            // ולידציה של השם
+            // ולידציה של השם והטלפון
             let isValid = true;
+            const invalidFields = [];
             if (name.length < 2) {
                 isValid = false;
+                invalidFields.push('name');
                 if (nameInput) nameInput.classList.add('is-invalid');
                 if (nameError) nameError.classList.add('active');
             }
 
-            // ולידציה של הטלפון (ספרות וסימני טלפון, לפחות 9 ספרות)
             const cleanPhone = phone.replace(/[\s\-\(\)\+]/g, '');
             if (cleanPhone.length < 9 || !/^\+?[0-9]{9,15}$/.test(cleanPhone)) {
                 isValid = false;
+                invalidFields.push('phone');
                 if (phoneInput) phoneInput.classList.add('is-invalid');
                 if (phoneError) phoneError.classList.add('active');
             }
 
             if (!isValid) {
+                trackEvent('form_validation_error', {
+                    event_category: 'Contact',
+                    error_fields: invalidFields.join(',')
+                });
                 return;
             }
 
+            const hasMessage = message.length > 0;
+            trackEvent('form_submit_attempt', {
+                event_category: 'Contact',
+                has_message: hasMessage
+            });
+
             // מצב טעינה בכפתור
             const originalBtnContent = submitBtn ? submitBtn.innerHTML : '';
-            const isHebrew = document.documentElement.lang !== 'en';
+            const isHebrew = pageLang === 'he';
             const loadingText = isHebrew ? 'שולח פרטים למערכת...' : 'Submitting details...';
 
             if (submitBtn) {
@@ -157,10 +290,11 @@ document.addEventListener('DOMContentLoaded', function() {
                 bot_check: botCheck
             };
 
-            const scriptUrl = GOOGLE_SHEETS_SCRIPT_URL || window.GOOGLE_SHEETS_SCRIPT_URL;
+            const scriptUrl = GOOGLE_SHEETS_SCRIPT_URL;
 
             try {
                 let sent = false;
+                let deliveryMethod = 'direct_webhook';
 
                 // נסיון 1: שליחה דרך שרת Node המקומי (ללא מגבלות CORS עם אימות מלא)
                 try {
@@ -171,6 +305,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     });
                     if (localRes.ok) {
                         sent = true;
+                        deliveryMethod = 'server_proxy';
                     }
                 } catch (netErr) {
                     console.warn('Local proxy not available, falling back to direct webhook:', netErr);
@@ -188,13 +323,13 @@ document.addEventListener('DOMContentLoaded', function() {
                     });
                 }
 
-                // רישום איוונט אנליטיקס
-                if (typeof window.gtag === 'function') {
-                    window.gtag('event', 'generate_lead', {
-                        event_category: 'Contact',
-                        event_label: isHebrew ? 'טופס פנייה' : 'Contact Form'
-                    });
-                }
+                // רישום המרה באנליטיקס (ללא שום מידע אישי מזהה)
+                trackEvent('generate_lead', {
+                    event_category: 'Contact',
+                    event_label: isHebrew ? 'טופס פנייה' : 'Contact Form',
+                    delivery_method: deliveryMethod,
+                    has_message: hasMessage
+                });
 
                 // הצגת הודעת הצלחה
                 leadForm.style.display = 'none';
@@ -204,6 +339,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
             } catch (err) {
                 console.error('Submission error:', err);
+                trackEvent('form_submit_error', {
+                    event_category: 'Contact'
+                });
                 const errorMsg = isHebrew
                     ? 'חלה שגיאה בשליחת הפרטים. אנא נסו שוב בעוד מספר רגעים.'
                     : 'An error occurred while submitting. Please try again in a few moments.';
@@ -221,12 +359,16 @@ document.addEventListener('DOMContentLoaded', function() {
     if (resetFormBtn && leadForm && leadSuccess) {
         resetFormBtn.addEventListener('click', () => {
             leadForm.reset();
+            formStarted = false;
             hideAlert();
             leadSuccess.style.display = 'none';
             leadForm.style.display = 'block';
+            trackEvent('form_reset', {
+                event_category: 'Contact'
+            });
             if (submitBtn) {
                 submitBtn.disabled = false;
-                const isHebrew = document.documentElement.lang !== 'en';
+                const isHebrew = pageLang === 'he';
                 submitBtn.innerHTML = `
                     <span class="btn-text">${isHebrew ? 'קבלת שיחת ייעוץ חינם' : 'Get a Free Consultation'}</span>
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>

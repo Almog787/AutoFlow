@@ -1,0 +1,34 @@
+# GlobalCalcPro
+
+> Digital agency specializing in custom web development, business process automation, AI workflow integration, and personal knowledge management (Second Brain) systems. Based in Israel, serving clients in Hebrew and English.
+
+## Official Pages
+- [Hebrew Homepage](https://globalcalcpro.com/): Main site in Hebrew (RTL) covering services, workflow process, approach, case studies, FAQ, and free consultation contact form.
+- [English Homepage](https://globalcalcpro.com/en.html): Full English (LTR) version of GlobalCalcPro services, workflow process, approach, case studies, FAQ, and free consultation contact form.
+
+## Core Services
+- **Personal Knowledge Management (Second Brain)**: Smart workspaces built in Notion and Airtable for households, studies, renovation/construction projects, and personal organization.
+- **Custom Web Development**: Fast, responsive corporate websites, landing pages, and e-commerce stores tailored to brand identity and conversion.
+- **Data Synchronization & CRM**: Automated data pipelines connecting existing business tools, accounting software, calendars, and client systems without manual data entry.
+- **Sales & Client Automation**: Rapid automated handling of client inquiries, quote delivery, and structured follow-ups.
+- **Messaging Automation (WhatsApp/SMS)**: Instant customer replies, deadline alerts, and automated meeting scheduling.
+
+## Technologies Used
+- Make, Zapier, Notion, Airtable, ChatGPT (AI), Google Workspace, Shopify.
+
+## How It Works
+1. Characterization & Mapping — identify repetitive tasks and bottlenecks.
+2. Building & Implementation — construct connected automated workflows.
+3. Testing & Optimization — verify reliability and usability.
+4. Training & Peace of Mind — hand over simple daily workflows.
+
+## Frequently Asked Questions
+- **Suitable for individuals?** Yes, including home renovation, studies, tasks, documents, and budget organization.
+- **Suitable for small businesses?** Yes, typically helping lean teams save 5–10 hours of administrative work per week.
+- **Must existing software be replaced?** No, GlobalCalcPro connects existing tools (WhatsApp, Google Workspace, accounting software, calendars).
+
+## Contact & Resources
+- Consultation form (Hebrew): https://globalcalcpro.com/#contact
+- Consultation form (English): https://globalcalcpro.com/en.html#contact
+- XML Sitemap: https://globalcalcpro.com/sitemap.xml
+- Robots policy: https://globalcalcpro.com/robots.txt

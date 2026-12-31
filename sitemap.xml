@@ -1,22 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://globalcalcpro.com/</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="he" href="https://globalcalcpro.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://globalcalcpro.com/en.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://globalcalcpro.com/" />
+    <image:image>
+      <image:loc>https://globalcalcpro.com/assets/images/og_banner_globalcalcpro_1798724482245.jpg</image:loc>
+      <image:title>GlobalCalcPro - פיתוח אתרים ואוטומציה חכמה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://globalcalcpro.com/assets/images/hero_workspace_1794069808178.jpg</image:loc>
+      <image:title>סביבת עבודה פרודוקטיבית ומסודרת</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://globalcalcpro.com/assets/images/service_second_brain_1794069808805.jpg</image:loc>
+      <image:title>ארגון מידע וניהול אישי Second Brain</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://globalcalcpro.com/assets/images/service_web_dev_gcp_1798724485289.jpg</image:loc>
+      <image:title>פיתוח אתרים בהתאמה אישית</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://globalcalcpro.com/assets/images/service_crm_sync_gcp_1798724484540.jpg</image:loc>
+      <image:title>סנכרון נתונים ומערכות CRM</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://globalcalcpro.com/assets/images/service_sales_auto_gcp_1798724484287.jpg</image:loc>
+      <image:title>אוטומציה של תהליכי מכירות ושירות</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://globalcalcpro.com/assets/images/service_msg_auto_gcp_1798724485729.jpg</image:loc>
+      <image:title>אוטומציית הודעות WhatsApp ו-SMS</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://globalcalcpro.com/en.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://globalcalcpro.com/en.html" />
     <xhtml:link rel="alternate" hreflang="he" href="https://globalcalcpro.com/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://globalcalcpro.com/" />
+    <image:image>
+      <image:loc>https://globalcalcpro.com/assets/images/og_banner_globalcalcpro_1798724482245.jpg</image:loc>
+      <image:title>GlobalCalcPro - Web Development &amp; Smart Automation</image:title>
+    </image:image>
   </url>
 </urlset>
