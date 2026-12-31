@@ -244,9 +244,21 @@ document.addEventListener('DOMContentLoaded', async () => {
         filtered.forEach(post => {
             const card = document.createElement('article');
             card.className = 'post-card';
+            const hasStandaloneUrl = typeof post.url === 'string' && /^\.\/blog\/[a-z0-9\-\/]+\.html$/i.test(post.url);
 
-            const media = document.createElement('div');
+            const media = hasStandaloneUrl ? document.createElement('a') : document.createElement('div');
             media.className = 'post-card-media';
+            if (hasStandaloneUrl) {
+                media.href = post.url;
+                media.setAttribute('aria-label', post.title);
+                media.addEventListener('click', () => {
+                    trackEvent('blog_article_click', {
+                        event_category: 'Blog',
+                        post_slug: post.slug,
+                        post_type: post.type
+                    });
+                });
+            }
             const img = document.createElement('img');
             img.src = post.image;
             img.alt = post.imageAlt || post.title;
@@ -261,7 +273,22 @@ document.addEventListener('DOMContentLoaded', async () => {
             body.appendChild(createMetaRow(post));
 
             const h2 = document.createElement('h2');
-            h2.textContent = post.title;
+            if (hasStandaloneUrl) {
+                const titleLink = document.createElement('a');
+                titleLink.href = post.url;
+                titleLink.className = 'post-title-link';
+                titleLink.textContent = post.title;
+                titleLink.addEventListener('click', () => {
+                    trackEvent('blog_article_click', {
+                        event_category: 'Blog',
+                        post_slug: post.slug,
+                        post_type: post.type
+                    });
+                });
+                h2.appendChild(titleLink);
+            } else {
+                h2.textContent = post.title;
+            }
 
             const excerpt = document.createElement('p');
             excerpt.className = 'post-excerpt';
@@ -269,12 +296,27 @@ document.addEventListener('DOMContentLoaded', async () => {
 
             const footer = document.createElement('div');
             footer.className = 'post-card-footer';
-            const btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'post-read-btn';
-            btn.textContent = copy.readMore;
-            btn.addEventListener('click', () => openPost(post));
-            footer.appendChild(btn);
+            if (hasStandaloneUrl) {
+                const link = document.createElement('a');
+                link.href = post.url;
+                link.className = 'post-read-btn';
+                link.textContent = copy.readMore;
+                link.addEventListener('click', () => {
+                    trackEvent('blog_article_click', {
+                        event_category: 'Blog',
+                        post_slug: post.slug,
+                        post_type: post.type
+                    });
+                });
+                footer.appendChild(link);
+            } else {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'post-read-btn';
+                btn.textContent = copy.readMore;
+                btn.addEventListener('click', () => openPost(post));
+                footer.appendChild(btn);
+            }
 
             body.appendChild(h2);
             body.appendChild(excerpt);

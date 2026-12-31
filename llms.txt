@@ -1,35 +1,40 @@
 # GlobalCalcPro
 
-> Digital agency specializing in custom web development, business process automation, AI workflow integration, and personal knowledge management (Second Brain) systems. Based in Israel, serving clients in Hebrew and English.
+> Remote-first digital automation and web development agency helping small businesses, founders, and private individuals worldwide replace manual busywork with custom websites, AI workflow automations, and Notion Second Brain systems. Primary language: English (serving clients globally in English and Hebrew).
 
-## Official Pages
-- [Hebrew Homepage](https://globalcalcpro.com/): Main site in Hebrew (RTL) covering services, interactive automation vs manual preview, workflow process, approach, case studies, FAQ, and free consultation contact form.
-- [English Homepage](https://globalcalcpro.com/en.html): Full English (LTR) version of GlobalCalcPro services, interactive automation preview, process, approach, case studies, FAQ, and free consultation contact form.
-- [Blog & Recommendations (Hebrew)](https://globalcalcpro.com/blog.html): Practical Hebrew articles, automation guides, and tool recommendations.
-- [Blog & Recommendations (English)](https://globalcalcpro.com/blog-en.html): Practical English articles, automation guides, and tool recommendations.
+## Primary Pages (English — International Default)
+- [Homepage (English)](https://globalcalcpro.com/): Core services, interactive automation vs manual preview, workflow process, approach, illustrative outcomes, featured guides, FAQ, and free consultation form.
+- [Blog & Recommendations (English)](https://globalcalcpro.com/blog.html): Source-verified guides, automation playbooks, and recommended tool stacks.
 
-## Featured Articles & Recommendations
-- 5 Workflows Every Small Business Can Automate This Week (https://globalcalcpro.com/blog.html#5-workflows-to-automate | https://globalcalcpro.com/blog-en.html#5-workflows-to-automate-en)
-- Recommended Stack: Combining Notion, Make, and Google Sheets (https://globalcalcpro.com/blog.html#recommended-stack-notion-make-sheets | https://globalcalcpro.com/blog-en.html#recommended-stack-notion-make-sheets-en)
-- Practical Guide: Building a Second Brain for Personal Projects (https://globalcalcpro.com/blog.html#second-brain-personal-projects-guide | https://globalcalcpro.com/blog-en.html#second-brain-personal-projects-guide-en)
+## Standalone English Articles & Guides
+- [5 Workflows Every Small Business Can Automate This Week](https://globalcalcpro.com/blog/5-workflows-to-automate.html): Practical guide to inquiry intake, calendar reminders, monthly reporting, document filing, and proposal tracking using Google Workspace and Apps Script.
+- [Recommended Stack: Combining Notion, Make, and Google Sheets](https://globalcalcpro.com/blog/recommended-stack-notion-make-sheets.html): Low-maintenance tool recommendation for freelancers, remote teams, and personal projects.
+- [Practical Guide: Building a Second Brain for Personal Projects](https://globalcalcpro.com/blog/second-brain-personal-projects-guide.html): Three-step framework for organizing renovations, studies, budgets, and household records.
+
+## Hebrew Edition
+- [Hebrew Homepage](https://globalcalcpro.com/he.html): Full Hebrew (RTL) version of GlobalCalcPro.
+- [Hebrew Blog Hub](https://globalcalcpro.com/blog-he.html): Hebrew guides and recommendations.
+- [Hebrew Article — 5 Workflows to Automate](https://globalcalcpro.com/blog/he/5-workflows-to-automate.html)
+- [Hebrew Article — Notion, Make & Google Sheets Stack](https://globalcalcpro.com/blog/he/recommended-stack-notion-make-sheets.html)
+- [Hebrew Article — Building a Second Brain](https://globalcalcpro.com/blog/he/second-brain-personal-projects-guide.html)
 
 ## Editorial & Verification Standards
-- Editorial & Verification Policy (Hebrew): https://globalcalcpro.com/blog.html#editorial-policy
-- Editorial & Verification Policy (English): https://globalcalcpro.com/blog-en.html#editorial-policy
-- Guides and tool recommendations are reviewed by the GlobalCalcPro Editorial Team with publication/review dates and direct citations to official documentation (Google Workspace, Apps Script, Google Drive, Google Calendar, Notion, Make).
+- Editorial & Verification Policy (English): https://globalcalcpro.com/blog.html#editorial-policy
+- Editorial & Verification Policy (Hebrew): https://globalcalcpro.com/blog-he.html#editorial-policy
+- Guides and tool recommendations are reviewed by the GlobalCalcPro Editorial Team with publication/review dates and direct citations to official vendor documentation (Google Workspace, Apps Script, Google Drive, Google Calendar, Notion, Make).
 
-## Core Services
-- **Personal Knowledge Management (Second Brain)**: Smart workspaces built in Notion and Airtable for households, studies, renovation/construction projects, and personal organization.
-- **Custom Web Development**: Fast, responsive corporate websites, landing pages, and e-commerce stores tailored to brand identity and conversion.
-- **Data Synchronization & CRM**: Automated data pipelines connecting existing business tools, accounting software, calendars, and client systems without manual data entry.
-- **Sales & Client Automation**: Rapid automated handling of client inquiries, quote delivery, and structured follow-ups.
-- **Messaging Automation (WhatsApp/SMS)**: Instant customer replies, deadline alerts, and automated meeting scheduling.
+## Core Services (Worldwide · Remote-First)
+- **Personal Knowledge Management (Second Brain)**: Smart workspaces built in Notion and Airtable for households, studies, renovations, and personal organization.
+- **Custom Web Development**: Fast, responsive corporate websites, landing pages, and e-commerce storefronts.
+- **Data Synchronization & CRM**: Automated data pipelines connecting forms, spreadsheets, accounting tools, calendars, and client systems.
+- **Sales & Client Automation**: Rapid automated replies, quote workflows, and structured follow-ups.
+- **Messaging Automation (WhatsApp/SMS)**: Instant replies, deadline alerts, and automated scheduling across time zones.
 
 ## Technologies Used
-- Make, Zapier, Notion, Airtable, ChatGPT (AI), Google Workspace, Shopify.
+- Make, Zapier, Notion, Airtable, ChatGPT (AI), Google Workspace & Apps Script, Shopify.
 
-## Contact & Resources
-- Consultation form (Hebrew): https://globalcalcpro.com/#contact
-- Consultation form (English): https://globalcalcpro.com/en.html#contact
+## Contact & Technical Resources
+- Consultation form (English): https://globalcalcpro.com/#contact
+- Consultation form (Hebrew): https://globalcalcpro.com/he.html#contact
 - XML Sitemap: https://globalcalcpro.com/sitemap.xml
 - Robots policy: https://globalcalcpro.com/robots.txt

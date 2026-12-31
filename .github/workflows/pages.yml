@@ -28,17 +28,19 @@ jobs:
         run: |
           rm -rf _site
           mkdir -p _site
-          cp index.html en.html blog.html blog-en.html 404.html sitemap.xml robots.txt llms.txt CNAME _site/
-          cp -r assets _site/
+          cp index.html he.html en.html blog.html blog-he.html blog-en.html 404.html sitemap.xml robots.txt llms.txt CNAME _site/
+          cp -r assets blog _site/
           touch _site/.nojekyll
 
       - name: Verify staged site files
         run: |
-          for file in index.html en.html blog.html blog-en.html 404.html sitemap.xml robots.txt llms.txt CNAME; do
+          for file in index.html he.html en.html blog.html blog-he.html blog-en.html 404.html sitemap.xml robots.txt llms.txt CNAME; do
             test -s "_site/${file}" || { echo "Missing or empty: ${file}"; exit 1; }
           done
           test -s "_site/assets/data/posts.json" || { echo "Missing posts.json"; exit 1; }
           test -d "_site/assets/images" || { echo "Missing assets/images"; exit 1; }
+          test -s "_site/blog/5-workflows-to-automate.html" || { echo "Missing standalone EN article"; exit 1; }
+          test -s "_site/blog/he/5-workflows-to-automate.html" || { echo "Missing standalone HE article"; exit 1; }
           python3 -c "import xml.etree.ElementTree as ET; ET.parse('_site/sitemap.xml')"
           echo "All staged public files verified."
 

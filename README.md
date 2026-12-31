@@ -1,9 +1,9 @@
-# 🚀 GlobalCalcPro | Smart Web Development & Business Automation
+# GlobalCalcPro | Global Web Development & Workflow Automation
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Active-brightgreen" alt="Status">
+  <img src="https://img.shields.io/badge/Primary%20Language-English%20(Global)-blue" alt="Primary Language">
   <img src="https://img.shields.io/badge/Stack-HTML5%20%7C%20CSS3%20%7C%20Node.js-blue" alt="Stack">
-  <img src="https://img.shields.io/badge/CRM-Google%20Sheets%20Automated-success" alt="CRM">
   <a href="https://globalcalcpro.com/">
     <img src="https://img.shields.io/badge/Website-Visit%20Site-orange" alt="Website">
   </a>
@@ -11,59 +11,41 @@
 
 ---
 
-## 🇮🇱 עברית (Hebrew)
+## English (Primary International Edition)
 
-### הפכו את האתר שלכם למכונה שמייצרת לקוחות
-**GlobalCalcPro** היא סוכנות דיגיטל ואוטומציה עסקית המתמחה בבניית אתרים חכמים ואוטומציה של תהליכי עבודה. אנחנו בונים מערכות תפעוליות שמייצרות לידים, חוסכות שעות עבודה ידניות ומסדרות את הנתונים ישירות במערכות הניהול שלכם.
+**GlobalCalcPro** is a remote-first digital automation and web development agency helping businesses, founders, and private individuals worldwide replace repetitive manual work with custom websites, AI workflow automations, and Notion Second Brain systems.
 
-#### 🛠 מה אנחנו עושים?
-* **פיתוח אתרים בהתאמה אישית:** אתרי תדמית, דפי נחיתה וחנויות איקומרס מהירות וממירות.
-* **אוטומציה עסקית (Make / Zapier / Google Apps Script):** חיבור האתר למערכות ה-CRM, הנהלת חשבונות ויומנים.
-* **טפסי לידים וסנכרון מלא:** קליטת פרטי לקוחות והזרמתם ישירות ל-Google Sheets / CRM בזמן אמת.
-* **הגנה מובנית מספאם:** מנגנון Honeypot סמוי לסינון בוטים ופניות סרק.
+### Core Capabilities
+* **Custom Web Development:** Fast, responsive websites, landing pages, and e-commerce storefronts tailored for search visibility and conversion.
+* **Workflow & CRM Automation:** Automated connections across Make, Zapier, Google Workspace, Apps Script, and client tracking sheets.
+* **Personal Knowledge Management (Second Brain):** Structured Notion and Airtable workspaces for households, studies, renovations, and projects.
+* **International Bilingual Architecture:** English (`/` and `/blog.html`) as the global `x-default`, paired with reciprocal Hebrew RTL pages (`/he.html` and `/blog-he.html`).
+* **Standalone SEO Articles:** Dedicated crawlable HTML pages under `/blog/` (English) and `/blog/he/` (Hebrew) with `BlogPosting`, `FAQPage`, and `BreadcrumbList` JSON-LD plus official vendor documentation citations.
 
-#### 📊 מערכת ה-CRM המחוברת לטופס
-טופס יצירת הקשר באתר מחובר ישירות ל-Google Sheets באמצעות Webhook של **Google Apps Script**:
-1. **לידים נכנסים:** תאריך ושעה, שם מלא, טלפון, פירוט האתגר, וצ'קבוקס "טופל? (V)".
-2. **דשבורד CRM:** סה"כ לידים, כמות לידים שטופלו, לידים הממתינים לטיפול, ואחוז טיפול כולל.
-
----
-
-## 🇺🇸 English Version
-
-### Turn your website into a client-generating machine
-**GlobalCalcPro** is a digital boutique agency specializing in building smart websites and business workflow automations. We design operational systems that save time, eliminate repetitive manual data entry, and streamline your operations.
-
-#### 🛠 Core Capabilities
-* **Custom Web Development:** High-converting landing pages and fast corporate websites.
-* **Workflow & CRM Automation:** Automated routing of leads directly to Google Sheets or custom CRMs.
-* **Multi-Language Architecture:** Seamless bilingual experience (Hebrew RTL & English LTR).
-* **Anti-Spam Protection:** Integrated honeypot fields ensuring clean, bot-free inquiries.
-
-#### 🚀 Technical Architecture
-* **Frontend:** Clean Semantic HTML5, Modular CSS3, Modern Vanilla JavaScript (ES Modules).
-* **Backend:** Node.js & Express server with `/api/lead` proxy and static asset handling.
-* **SEO & Metadata:** Schema.org JSON-LD (`ProfessionalService`, `FAQPage`), OpenGraph, Twitter Cards, Canonical links.
-* **Lead Ingestion:** Google Apps Script Web App Webhook (`POST` with JSON payload).
+### Technical Architecture
+* **Frontend:** Semantic HTML5, modular CSS3, Vanilla ES Modules JavaScript.
+* **Server & Routing:** Node.js & Express (`server.js`) with `/api/lead` proxy, strict static allowlist, and HTTP `301` redirects from legacy `/en.html` → `/` and `/blog-en.html` → `/blog.html`.
+* **SEO & AI Discovery:** `sitemap.xml` (with `hreflang` + Google Image Sitemap), `robots.txt` (explicit search & AI crawler access), `llms.txt`, OpenGraph, Twitter Cards, and GA4 (`G-RX488HKW95`).
 
 ---
 
-## 💻 התקנה והרצה מקומית (Local Development)
+## עברית (מהדורה משנית)
+
+**GlobalCalcPro** פועלת מרחוק באנגלית (כשפה ראשית בינלאומית) ובעברית, ומסייעת לעסקים קטנים, עצמאים ואנשים פרטיים לבנות אתרים מהירים, אוטומציות עסקיות ומערכות ארגון מידע (Second Brain).
+
+* עמוד הבית באנגלית (ראשי): `https://globalcalcpro.com/`
+* עמוד הבית בעברית: `https://globalcalcpro.com/he.html`
+* בלוג ומדריכים באנגלית: `https://globalcalcpro.com/blog.html`
+* בלוג ומדריכים בעברית: `https://globalcalcpro.com/blog-he.html`
+
+---
+
+## Local Development
 
 ```bash
-# 1. התקנת תלויות
 npm install
-
-# 2. הרצת שרת הפיתוח
 npm run dev
-
-# 3. פתיחה בדפדפן
 # http://localhost:3000
 ```
 
----
-
-<p align="center">
-  Built with ❤️ by <b>GlobalCalcPro</b> <br>
-  © 2026 GlobalCalcPro Digital Solutions. All rights reserved.
-</p>
+© 2026 GlobalCalcPro. All rights reserved.

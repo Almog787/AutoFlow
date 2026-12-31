@@ -76,12 +76,22 @@ app.post('/api/lead', async (req, res) => {
 // Serve strictly public site assets and pages (avoid exposing server/config files)
 app.use('/assets', express.static(path.join(__dirname, 'assets'), { dotfiles: 'ignore', index: false }));
 
+// Permanent 301 redirects from legacy English URLs to canonical root URLs
+app.get('/en.html', (req, res) => res.redirect(301, '/'));
+app.get('/blog-en.html', (req, res) => res.redirect(301, '/blog.html'));
+
 const publicFiles = new Map([
   ['/', 'index.html'],
   ['/index.html', 'index.html'],
-  ['/en.html', 'en.html'],
+  ['/he.html', 'he.html'],
   ['/blog.html', 'blog.html'],
-  ['/blog-en.html', 'blog-en.html'],
+  ['/blog-he.html', 'blog-he.html'],
+  ['/blog/5-workflows-to-automate.html', 'blog/5-workflows-to-automate.html'],
+  ['/blog/recommended-stack-notion-make-sheets.html', 'blog/recommended-stack-notion-make-sheets.html'],
+  ['/blog/second-brain-personal-projects-guide.html', 'blog/second-brain-personal-projects-guide.html'],
+  ['/blog/he/5-workflows-to-automate.html', 'blog/he/5-workflows-to-automate.html'],
+  ['/blog/he/recommended-stack-notion-make-sheets.html', 'blog/he/recommended-stack-notion-make-sheets.html'],
+  ['/blog/he/second-brain-personal-projects-guide.html', 'blog/he/second-brain-personal-projects-guide.html'],
   ['/sitemap.xml', 'sitemap.xml'],
   ['/robots.txt', 'robots.txt'],
   ['/llms.txt', 'llms.txt'],
